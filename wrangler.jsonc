@@ -1,6 +1,6 @@
 {
   "name": "quill",
-  "compatibility_date": "2026-10-12",
+  "compatibility_date": "2026-12-01",
   "assets": { "directory": "./dist" },
   // The custom domain is the only address: no workers.dev, no preview URLs.
   "workers_dev": false,

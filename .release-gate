@@ -1,1 +1,1 @@
-GATE_CMD="bun run check:ci"
+GATE_CMD="bun install --frozen-lockfile && bun run check:ci"

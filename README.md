@@ -6,6 +6,8 @@ A local web app for playing Scott Malthouse's [Quill](https://www.drivethrurpg.c
 
 Play it at <https://quill.philoserf.com>.
 
+Read the [architectural decisions](docs/adr/) for how Quill came to work this way.
+
 ## Run
 
 ```sh
